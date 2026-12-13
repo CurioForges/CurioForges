@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/architecture-banner.svg" alt="CurioForges — Build software that can evolve. Independent business domains, public message contracts and Atelier Kernel infrastructure." width="100%">
+  <img src="https://raw.githubusercontent.com/CurioForges/CurioForges/23af857fe5628586de405f989cc0af3df10cc3a0/assets/architecture-banner.svg" alt="CurioForge — Build software that can evolve. Independent business domains, public message contracts and Atelier Kernel infrastructure." width="100%">
 </p>
 
 <p align="center">
