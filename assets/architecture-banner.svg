@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+<title id="title">CurioForges — Build software that can evolve</title>
+<desc id="desc">Independent software engineering. AI agents work through public contracts on isolated business domains. Atelier Kernel provides shared infrastructure, without owning business decisions.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1323"/><stop offset="1" stop-color="#080c15"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#58e0c1"/><stop offset=".55" stop-color="#5388f5"/><stop offset="1" stop-color="#8175d8"/></linearGradient>
+  <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#183449"/><stop offset="1" stop-color="#15243d"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#3883d9" stop-opacity=".18"/><stop offset="1" stop-color="#3883d9" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#7593b9" stroke-opacity=".075" fill="none"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="418" rx="19" fill="url(#bg)" stroke="#2b3e58" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="416" rx="18" fill="url(#grid)"/>
+<ellipse cx="758" cy="213" rx="250" ry="200" fill="url(#glow)"/>
+<path d="M24 44V24H44 M956 24H976V44 M24 376V396H44 M956 396H976V376" stroke="#66a4e5" stroke-opacity=".6" stroke-width="1.5" fill="none"/>
+<path d="M50 62h42" stroke="url(#edge)" stroke-width="3" stroke-linecap="round"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" fill="#88a6bf" font-size="12" letter-spacing="2">
+ <text x="105" y="66">INDEPENDENT ENGINEERING</text>
+ <text x="953" y="42" text-anchor="end" fill="#80d9c5" font-size="11">ARCHITECTURE / 01</text>
+</g>
+<g font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+ <text x="47" y="128" fill="#edf5ff" font-weight="750" font-size="59" letter-spacing="-3">CurioForges</text>
+ <text x="50" y="178" fill="#f3f7ff" font-weight="650" font-size="30" letter-spacing="-.8">Build software</text>
+ <text x="50" y="215" fill="#79e4ce" font-weight="650" font-size="30" letter-spacing="-.8">that can evolve.</text>
+ <text x="51" y="260" fill="#a9bdd3" font-size="17">Process-level cognitive isolation.</text>
+ <text x="51" y="285" fill="#a9bdd3" font-size="17">Explicit contracts. Shared infrastructure.</text>
+ <text x="51" y="310" fill="#a9bdd3" font-size="17">Designed for humans and AI agents.</text>
+</g>
+<path d="M505 87V328" stroke="#293c53" stroke-dasharray="3 6"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12">
+ <rect x="552" y="82" width="180" height="42" rx="7" fill="#101c2b" stroke="#4f647f"/>
+ <rect x="750" y="82" width="180" height="42" rx="7" fill="#101c2b" stroke="#4f647f"/>
+ <circle cx="568" cy="103" r="3" fill="#80d9c5"/><circle cx="766" cy="103" r="3" fill="#80d9c5"/>
+ <text x="642" y="108" fill="#c2d6ed" text-anchor="middle">HUMAN DEVELOPER</text>
+ <text x="840" y="108" fill="#c2d6ed" text-anchor="middle">AI CODING AGENT</text>
+ <path d="M642 124v18h198v-18 M741 142v17" stroke="#6ca5d9" fill="none"/>
+ <rect x="552" y="159" width="378" height="36" rx="6" fill="#102c33" stroke="#327f77"/>
+ <text x="741" y="181" fill="#82e7d4" text-anchor="middle" letter-spacing="1.4">PUBLIC MESSAGE CONTRACTS</text>
+ <path d="M610 195v20 M741 195v20 M872 195v20" stroke="#74d5c4" stroke-width="1.5" fill="none"/>
+ <g fill="#111e30" stroke="#44678f">
+ <rect x="552" y="215" width="116" height="54" rx="7"/><rect x="683" y="215" width="116" height="54" rx="7"/><rect x="814" y="215" width="116" height="54" rx="7"/>
+ </g>
+ <g text-anchor="middle"><text x="610" y="237" fill="#ecf4ff">DOMAIN A</text><text x="741" y="237" fill="#ecf4ff">DOMAIN B</text><text x="872" y="237" fill="#ecf4ff">DOMAIN C</text>
+ <g fill="#89a6c4" font-size="10"><text x="610" y="253">own logic</text><text x="741" y="253">own facts</text><text x="872" y="253">own lifecycle</text></g></g>
+ <path d="M610 269v17 M741 269v17 M872 269v17" fill="none" stroke="#619cfa" stroke-width="1.6"/>
+ <rect x="552" y="286" width="378" height="66" rx="9" fill="url(#core)" stroke="#588cd6" stroke-width="1.5"/>
+ <text x="741" y="312" text-anchor="middle" font-size="18" font-weight="700" fill="#d6e9ff" letter-spacing="1.2">ATELIER KERNEL</text>
+ <text x="741" y="333" text-anchor="middle" font-size="11" fill="#a2bddb">IPC / STORAGE / RECEIPTS / SUPERVISION</text>
+ <circle cx="610" cy="277" r="3" fill="#9ac4ff"><animate attributeName="opacity" values="1;.25;1" dur="2.8s" repeatCount="indefinite"/></circle>
+ <circle cx="741" cy="277" r="3" fill="#9ac4ff"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle>
+ <circle cx="872" cy="277" r="3" fill="#9ac4ff"><animate attributeName="opacity" values="1;.25;1" dur="3.6s" repeatCount="indefinite"/></circle>
+</g>
+<path d="M50 365H950" stroke="#32475d"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#9eb4cb" letter-spacing=".6">
+ <circle cx="55" cy="386" r="3.5" fill="#79e4ce"/><text x="67" y="390">ISOLATE RESPONSIBILITIES</text>
+ <circle cx="365" cy="386" r="3.5" fill="#79e4ce"/><text x="377" y="390">TRUST THE SOURCE OF TRUTH</text>
+ <circle cx="704" cy="386" r="3.5" fill="#79e4ce"/><text x="716" y="390">REUSE THE FOUNDATION</text>
+</g>
+</svg>
