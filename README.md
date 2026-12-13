@@ -8,14 +8,14 @@
 
 ---
 
-<details>
-<summary><strong>Projects &amp; Architecture</strong></summary>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/CurioForges/Kernel/master/docs/kernel.svg" width="36" height="36" alt="Atelier Kernel" title="Atelier Kernel"> &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/CurioForges/RunnerMeld/master/docs/runnermeld.svg" width="36" height="36" alt="RunnerMeld" title="RunnerMeld"> &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/CurioForges/App/master/src/assets/atelier-mark.svg" width="36" height="36" alt="Atelier" title="Atelier">
 </p>
+
+<details>
+<summary><strong>Projects &amp; Architecture</strong></summary>
 
 ## Projects
 ### Atelier Kernel
