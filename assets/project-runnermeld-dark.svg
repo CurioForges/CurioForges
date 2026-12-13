@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="152 0 141 24" width="141" height="24" role="img" aria-label="RunnerMeld">
+<g fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="16" font-weight="600">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="155" y="4" width="16" height="16">
+  <title id="title">RunnerMeld</title>
+  <rect width="256" height="256" rx="56" fill="#1f2a24"/>
+  <path d="M62 72h22c28 0 25 56 56 56M62 184h22c28 0 25-56 56-56"
+        fill="none" stroke="#9eb59a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 128h130m-26-25 26 25-26 25" fill="none" stroke="#f4f1e8"
+        stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="62" cy="72" r="12" fill="#9eb59a"/>
+  <circle cx="62" cy="128" r="12" fill="#f4f1e8"/>
+  <circle cx="62" cy="184" r="12" fill="#9eb59a"/>
+</svg>
+<text x="177" y="18" textLength="93" lengthAdjust="spacing">RunnerMeld</text>
+<circle cx="283" cy="12" r="1.7"/>
+</g>
+</svg>
