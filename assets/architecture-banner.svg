@@ -16,7 +16,7 @@
 </defs>
 <g clip-path="url(#panel)">
 <rect x="0" y="0" width="1000" height="420" fill="#F4F0E7"/>
-<rect x="482" y="0" width="518" height="420" fill="#202329"/>
+<rect id="architecture-panel" x="482" y="0" width="518" height="420" fill="#202329"/>
 <rect x="482" y="0" width="518" height="420" fill="url(#grid)"/>
 <rect x="482" y="0" width="4" height="420" fill="#FF7547"/>
 <svg xmlns="http://www.w3.org/2000/svg" x="28" y="22" width="88" height="88" viewBox="0 0 200 200" role="img" aria-label="CurioForge A2.9">
@@ -45,60 +45,56 @@
   <path d="M44 355H440" stroke="#89919D" stroke-opacity=".55"/>
   <text x="44" y="378" fill="#202329" letter-spacing="1.2">ART / CODE / SYSTEMS</text>
   <text x="44" y="397" fill="#202329" opacity=".7">FORM A2.9 · STRUCTURE → EMERGENCE</text>
-  <text x="510" y="33" fill="#F4F0E7" letter-spacing="1.7">01 / ARCHITECTURE</text>
-  <circle class="trace" cx="925" cy="29" r="4" fill="#FF7547"/>
-  <text x="936" y="33" fill="#F4F0E7" font-size="10">IPC</text>
-  <g fill="#202329" stroke="#89919D">
-    <rect x="530" y="62" width="164" height="44" rx="5"/>
-    <rect x="726" y="62" width="164" height="44" rx="5"/>
-    <rect x="530" y="145" width="360" height="29" rx="4"/>
-    <rect x="530" y="193" width="360" height="67" rx="5" stroke="#FF7547" stroke-width="1.5"/>
-    <rect x="493" y="295" width="122" height="51" rx="4"/>
-    <rect x="649" y="295" width="122" height="51" rx="4"/>
-    <rect x="805" y="295" width="122" height="51" rx="4"/>
-  </g>
-  <g stroke="#89919D" stroke-opacity=".8" stroke-width="1.2" fill="none">
-    <path d="M612 106 V123 H710 V145"/>
-    <path d="M808 106 V123 H710 V145"/>
-    <path d="M710 174 V193"/>
-    <path d="M571 260 V277 H554 V295"/>
-    <path d="M710 260 V295"/>
-    <path d="M849 260 V277 H866 V295"/>
-  </g>
-  <g stroke="#FF7547" stroke-width="2.4" fill="none" stroke-linecap="round">
-    <path class="signal" d="M612 106 V123 H710 V145" pathLength="100" style="animation-delay:-0s"/>
-    <path class="signal" d="M808 106 V123 H710 V145" pathLength="100" style="animation-delay:-1.2s"/>
-    <path class="signal" d="M710 174 V193" pathLength="100" style="animation-delay:-0.65s"/>
-    <path class="signal" d="M571 260 V277 H554 V295" pathLength="100" style="animation-delay:-1s"/>
-    <path class="signal" d="M710 260 V295" pathLength="100" style="animation-delay:-1.55s"/>
-    <path class="signal" d="M849 260 V277 H866 V295" pathLength="100" style="animation-delay:-2.1s"/>
-  </g>
-  <g fill="#F4F0E7" text-anchor="middle">
-    <text x="612" y="89" font-size="12">HUMAN DEVELOPER</text>
-    <text x="808" y="89" font-size="12">AI CODING AGENT</text>
-    <text x="710" y="164" font-size="12" letter-spacing="1">PUBLIC MESSAGE CONTRACTS</text>
-    <text x="710" y="219" font-size="20" font-weight="700" letter-spacing="1">ATELIER KERNEL</text>
-    <text x="710" y="242" font-size="10.5" fill="#F4F0E7" opacity=".8">IPC / STORAGE / RECEIPTS / SUPERVISION</text>
-    <text x="554" y="317" font-size="12">DOMAIN A</text>
-    <text x="710" y="317" font-size="12">DOMAIN B</text>
-    <text x="866" y="317" font-size="12">DOMAIN C</text>
-    <g font-size="10" fill="#89919D">
-      <text x="554" y="333">own logic</text>
-      <text x="710" y="333">own facts</text>
-      <text x="866" y="333">own lifecycle</text>
+  <!-- BEGIN GENERATED ARCHITECTURE -->
+  <g data-layout="computed">
+    <text x="510" y="33" font-size="11" fill="#F4F0E7" letter-spacing="1.7">01 / ARCHITECTURE</text>
+    <circle class="trace" cx="941" cy="29" r="4" fill="#FF7547"/>
+    <text x="972" y="33" font-size="10" fill="#F4F0E7" text-anchor="end">IPC</text>
+    <g fill="#202329" stroke="#89919D">
+      <rect x="510" y="62" width="222" height="44" rx="5"/>
+      <rect x="750" y="62" width="222" height="44" rx="5"/>
+      <rect x="510" y="145" width="462" height="29" rx="5"/>
+      <rect x="510" y="193" width="462" height="67" rx="5" stroke="#FF7547" stroke-width="1.5"/>
+      <rect x="510" y="295" width="142" height="51" rx="5"/>
+      <rect x="670" y="295" width="142" height="51" rx="5"/>
+      <rect x="830" y="295" width="142" height="51" rx="5"/>
+    </g>
+    <g stroke="#89919D" stroke-opacity=".8" stroke-width="1.2" fill="none">
+      <path d="M621 106 V125.5 H741 V145"/>
+      <path d="M861 106 V125.5 H741 V145"/>
+      <path d="M741 174 V193"/>
+      <path d="M581 260 V295"/>
+      <path d="M741 260 V295"/>
+      <path d="M901 260 V295"/>
+    </g>
+    <g stroke="#FF7547" stroke-width="2.4" fill="none" stroke-linecap="round">
+      <path class="signal" d="M621 106 V125.5 H741 V145" pathLength="100" style="animation-delay:-0s"/>
+      <path class="signal" d="M861 106 V125.5 H741 V145" pathLength="100" style="animation-delay:-1.2s"/>
+      <path class="signal" d="M741 174 V193" pathLength="100" style="animation-delay:-0.65s"/>
+      <path class="signal" d="M581 260 V295" pathLength="100" style="animation-delay:-1s"/>
+      <path class="signal" d="M741 260 V295" pathLength="100" style="animation-delay:-1.55s"/>
+      <path class="signal" d="M901 260 V295" pathLength="100" style="animation-delay:-2.1s"/>
+    </g>
+    <g fill="#F4F0E7" text-anchor="middle" dominant-baseline="central">
+      <text x="621" y="84" font-size="12" >HUMAN DEVELOPER</text>
+      <text x="861" y="84" font-size="12" >AI CODING AGENT</text>
+      <text x="741" y="159.5" font-size="12" letter-spacing="1">PUBLIC MESSAGE CONTRACTS</text>
+      <text x="741" y="215.5" font-size="20" font-weight="700" letter-spacing="1">ATELIER KERNEL</text>
+      <text x="741" y="239.5" font-size="10.5" opacity=".8">IPC / STORAGE / RECEIPTS / SUPERVISION</text>
+      <text x="581" y="312.5" font-size="12" >DOMAIN A</text>
+      <text x="741" y="312.5" font-size="12" >DOMAIN B</text>
+      <text x="901" y="312.5" font-size="12" >DOMAIN C</text>
+      <g fill="#89919D"><text x="581" y="329.5" font-size="10" >own logic</text><text x="741" y="329.5" font-size="10" >own facts</text><text x="901" y="329.5" font-size="10" >own lifecycle</text></g>
+    </g>
+    <g fill="#FF7547"><circle class="activity" cx="581" cy="260" r="3" style="animation-delay:-1s"/><circle class="activity" cx="741" cy="260" r="3" style="animation-delay:-1.55s"/><circle class="activity" cx="901" cy="260" r="3" style="animation-delay:-2.1s"/></g>
+    <path d="M510 366H972" stroke="#89919D" stroke-opacity=".5"/>
+    <g fill="#F4F0E7" font-size="10" dominant-baseline="central">
+      <circle cx="514" cy="387" r="3" fill="#FF7547"/><text x="524" y="387" font-size="10" >ISOLATE</text>
+      <circle cx="674" cy="387" r="3" fill="#FF7547"/><text x="684" y="387" font-size="10" >TRUST THE SOURCE</text>
+      <circle cx="834" cy="387" r="3" fill="#FF7547"/><text x="844" y="387" font-size="10" >REUSE</text>
     </g>
   </g>
-  <g fill="#FF7547">
-    <circle class="activity" cx="571" cy="260" r="3"/>
-    <circle class="activity" cx="710" cy="260" r="3" style="animation-delay:-1.55s"/>
-    <circle class="activity" cx="849" cy="260" r="3" style="animation-delay:-2.1s"/>
-  </g>
-  <path d="M510 366H966" stroke="#89919D" stroke-opacity=".5"/>
-  <g fill="#F4F0E7" font-size="10">
-    <circle cx="514" cy="387" r="3" fill="#FF7547"/><text x="524" y="391">ISOLATE</text>
-    <circle cx="659" cy="387" r="3" fill="#FF7547"/><text x="669" y="391">TRUST THE SOURCE</text>
-    <circle cx="850" cy="387" r="3" fill="#FF7547"/><text x="860" y="391">REUSE</text>
-  </g>
+  <!-- END GENERATED ARCHITECTURE -->
 </g>
 </g>
 <rect x="1" y="1" width="998" height="418" rx="13" fill="none" stroke="#89919D" stroke-opacity=".5" stroke-width="2"/>
