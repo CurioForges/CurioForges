@@ -7,10 +7,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-strip-dark.svg">
-    <img src="assets/project-strip-light.svg" width="371" height="24" alt="Atelier Kernel · RunnerMeld · Atelier">
-  </picture>
+  <a href="https://github.com/CurioForges/Kernel" title="Atelier Kernel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kernel-dark.svg"><img src="assets/project-kernel-light.svg" width="152" height="24" alt="Atelier Kernel"></picture></a><a href="https://github.com/CurioForges/RunnerMeld" title="RunnerMeld"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-runnermeld-dark.svg"><img src="assets/project-runnermeld-light.svg" width="141" height="24" alt="RunnerMeld"></picture></a><a href="https://github.com/CurioForges/App" title="Atelier"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-atelier-dark.svg"><img src="assets/project-atelier-light.svg" width="78" height="24" alt="Atelier"></picture></a>
 </p>
 
 ---
