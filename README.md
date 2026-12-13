@@ -7,9 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CurioForges/Kernel/master/docs/kernel.svg" width="24" height="24" alt="Atelier Kernel" title="Atelier Kernel"> &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/CurioForges/RunnerMeld/master/docs/runnermeld.svg" width="24" height="24" alt="RunnerMeld" title="RunnerMeld"> &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/CurioForges/App/master/src/assets/atelier-mark.svg" width="24" height="24" alt="Atelier" title="Atelier">
+  <strong><img src="https://raw.githubusercontent.com/CurioForges/Kernel/master/docs/kernel.svg" width="16" height="16" align="absmiddle" alt="Atelier Kernel" title="Atelier Kernel"> Atelier Kernel &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/CurioForges/RunnerMeld/master/docs/runnermeld.svg" width="16" height="16" align="absmiddle" alt="RunnerMeld" title="RunnerMeld"> RunnerMeld &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/CurioForges/App/master/src/assets/atelier-mark.svg" width="16" height="16" align="absmiddle" alt="Atelier" title="Atelier"> Atelier</strong>
 </p>
 
 ---
