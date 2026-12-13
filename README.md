@@ -8,22 +8,62 @@
 
 ---
 
-## Projects
-
-<table align="center" width="100%">
-<tr>
-<td width="33%" valign="top" align="left"><details><summary><img src="https://raw.githubusercontent.com/CurioForges/Kernel/master/docs/kernel.svg" width="36" height="36" alt="Atelier Kernel" title="Atelier Kernel"></summary><h3>Atelier Kernel</h3><p><strong>The infrastructure layer for independently evolving business domains.</strong></p><p>A single-host Rust application microkernel designed to reduce the amount of unrelated code that human developers and AI agents must understand.</p><ul><li>Process-level cognitive isolation</li><li>Named message contracts, IPC and execution receipts</li><li>Durable domain-scoped storage, file objects and logs</li><li>Process supervision, dynamic attachment and rolling updates</li><li>Rust, Python and Node.js SDKs</li></ul><p><strong>MIT · Open source</strong></p><p><a href="https://github.com/CurioForges/Kernel">Repository</a> · <a href="https://curioforges.github.io/Kernel/">Website</a> · <a href="https://github.com/CurioForges/Kernel/blob/master/docs/INDEX.md">Documentation</a> · <a href="https://github.com/CurioForges/Kernel/releases">Releases</a></p></details></td>
-<td width="33%" valign="top" align="left"><details><summary><img src="https://raw.githubusercontent.com/CurioForges/RunnerMeld/master/docs/runnermeld.svg" width="36" height="36" alt="RunnerMeld" title="RunnerMeld"></summary><h3>RunnerMeld</h3><p><strong>Free CI compute, pooled across providers.</strong></p><p>Built on Atelier Kernel. Brings eligible free cloud compute and local hosts into a Gitea Actions instance, provisioning native runners on demand.</p><ul><li>Cluster: compute allocation and coordination</li><li>Providers: capacity, admission and resource lifecycle</li><li>Gitea: native dispatch and execution results</li><li>Web: domain facts, settings and controls</li></ul><p>Azure Pipelines · CNB Cloud · CircleCI · Local Host</p><p><strong>Apache-2.0 · Open source</strong></p><p><a href="https://github.com/CurioForges/RunnerMeld">Repository</a> · <a href="https://github.com/CurioForges/RunnerMeld#one-command-local-deployment">Deployment</a> · <a href="https://github.com/CurioForges/RunnerMeld/blob/master/CONTRIBUTING.md">Contributing</a></p></details></td>
-<td width="33%" valign="top" align="left"><details><summary><img src="https://raw.githubusercontent.com/CurioForges/App/master/src/assets/atelier-mark.svg" width="36" height="36" alt="Atelier" title="Atelier"></summary><h3>Atelier</h3><p><strong>A Windows AI creative workstation for repeatable media production.</strong></p><p>Video localization, multilingual dubbing, reusable production pipelines, scheduling, channel monitoring and authorized publishing. Independent domains coordinate through Atelier Kernel.</p><p><img src="https://raw.githubusercontent.com/CurioForges/App/master/docs/screenshots/home.png" width="280" alt="Atelier application overview"></p><p><strong>Proprietary application · Public beta</strong></p><p><a href="https://github.com/CurioForges/App">Repository</a> · <a href="https://github.com/CurioForges/dist-free">Public distribution</a></p></details></td>
-</tr>
-</table>
-
-<sub>Click a project icon to expand. / 点击项目图标展开。</sub>
-
----
-
 <details>
-<summary><strong>Architecture</strong></summary>
+<summary><strong>Projects &amp; Architecture</strong></summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CurioForges/Kernel/master/docs/kernel.svg" width="36" height="36" alt="Atelier Kernel" title="Atelier Kernel"> &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/CurioForges/RunnerMeld/master/docs/runnermeld.svg" width="36" height="36" alt="RunnerMeld" title="RunnerMeld"> &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/CurioForges/App/master/src/assets/atelier-mark.svg" width="36" height="36" alt="Atelier" title="Atelier">
+</p>
+
+## Projects
+### Atelier Kernel
+
+<strong>The infrastructure layer for independently evolving business domains.</strong>
+
+A single-host Rust application microkernel designed to reduce the amount of unrelated code that human developers and AI agents must understand.
+
+- Process-level cognitive isolation
+- Named message contracts, IPC and execution receipts
+- Durable domain-scoped storage, file objects and logs
+- Process supervision, dynamic attachment and rolling updates
+- Rust, Python and Node.js SDKs
+
+<strong>MIT · Open source</strong>
+
+<a href="https://github.com/CurioForges/Kernel">Repository</a> · <a href="https://curioforges.github.io/Kernel/">Website</a> · <a href="https://github.com/CurioForges/Kernel/blob/master/docs/INDEX.md">Documentation</a> · <a href="https://github.com/CurioForges/Kernel/releases">Releases</a>
+
+### RunnerMeld
+
+<strong>Free CI compute, pooled across providers.</strong>
+
+Built on Atelier Kernel. Brings eligible free cloud compute and local hosts into a Gitea Actions instance, provisioning native runners on demand.
+
+- Cluster: compute allocation and coordination
+- Providers: capacity, admission and resource lifecycle
+- Gitea: native dispatch and execution results
+- Web: domain facts, settings and controls
+
+Azure Pipelines · CNB Cloud · CircleCI · Local Host
+
+<strong>Apache-2.0 · Open source</strong>
+
+<a href="https://github.com/CurioForges/RunnerMeld">Repository</a> · <a href="https://github.com/CurioForges/RunnerMeld#one-command-local-deployment">Deployment</a> · <a href="https://github.com/CurioForges/RunnerMeld/blob/master/CONTRIBUTING.md">Contributing</a>
+
+### Atelier
+
+<strong>A Windows AI creative workstation for repeatable media production.</strong>
+
+Video localization, multilingual dubbing, reusable production pipelines, scheduling, channel monitoring and authorized publishing. Independent domains coordinate through Atelier Kernel.
+
+<img src="https://raw.githubusercontent.com/CurioForges/App/master/docs/screenshots/home.png" width="720" alt="Atelier application overview">
+
+<strong>Proprietary application · Public beta</strong>
+
+<a href="https://github.com/CurioForges/App">Repository</a> · <a href="https://github.com/CurioForges/dist-free">Public distribution</a>
+
+## Architecture
 
 **Reduce the cognitive scope of change, not just the number of lines of code.**
 
@@ -37,10 +77,7 @@ Instead of requiring a developer or AI agent to understand an entire application
 
 The kernel is a shared foundation, not a business decision-maker. RunnerMeld and Atelier apply this architecture to different problem domains.
 
-</details>
-
-<details>
-<summary><strong>Technology &amp; engineering workflow</strong></summary>
+## Technology &amp; engineering workflow
 
 | Area | Technologies and mechanisms |
 | :--- | :--- |
@@ -52,10 +89,7 @@ The kernel is a shared foundation, not a business decision-maker. RunnerMeld and
 
 Development agents are replaceable participants in the engineering workflow. Shared infrastructure and application contracts remain independent of any specific agent.
 
-</details>
-
-<details>
-<summary><strong>Engineering principles</strong></summary>
+## Engineering principles
 
 > **Own the responsibility. Own the fact. Own the fix.**
 
@@ -71,10 +105,7 @@ Development agents are replaceable participants in the engineering workflow. Sha
 
 Architecture correctness comes before local implementation correctness. A passing test suite does not justify a mechanism that violates domain boundaries.
 
-</details>
-
-<details>
-<summary><strong>关于 CurioForges</strong></summary>
+## 关于 CurioForges
 
 CurioForges 是独立开发品牌，Atelier 是旗下的产品与基础设施体系。
 
